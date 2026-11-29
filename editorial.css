@@ -11,6 +11,9 @@ body{background:var(--paper);color:var(--ink)}
 .hero-copy{padding-top:0}
 .hero .eyebrow{font-size:9px;color:var(--orange);letter-spacing:.16em}
 .hero h1{font-size:clamp(42px,4.7vw,60px);line-height:1.24;letter-spacing:-.085em;margin:24px 0 21px}
+.hero h1>span{display:block;white-space:nowrap}
+.hero h1 .hero-title-line-long{font-size:clamp(18px,2.1vw,30px);line-height:1.48;letter-spacing:-.06em}
+.hero h1 .hero-byline{font-size:.8em;line-height:1.25;letter-spacing:-.06em}
 .hero h1 em,.section-heading h2 em,.approach-title h2 em,.about-top h2 em,.contact-inner h2 em{color:var(--orange)}
 .hero-lede{font-size:14px;color:#536057;line-height:2}
 .hero-footnote{margin-top:58px}
