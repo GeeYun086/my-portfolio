@@ -182,4 +182,55 @@ body{background:var(--paper);color:var(--ink)}
 .hero h1>span{white-space:nowrap}
 .about-section,.about-section::before{background:#f8f6f0}
 @media(max-width:650px){.hero h1{font-size:clamp(16px,4.6vw,21px);line-height:1.55}}
+.hero{min-height:590px;padding-top:12px;padding-bottom:48px}
+.hero h1{font-size:clamp(36px,3.7vw,44px);line-height:1.22;letter-spacing:-.075em;margin:18px 0 16px}
+.hero h1>span{white-space:nowrap}
+.hero-lede{font-size:16px;line-height:1.8}
+.hero-actions{margin-top:24px}
+.hero-footnote{margin-top:30px}
+.hero-art{height:370px}
+.section-heading h2,.contact-inner h2{font-size:clamp(30px,2.5vw,34px);line-height:1.35}
+.section-heading h2{letter-spacing:-.07em}
+.about-top h2{font-size:clamp(36px,3.7vw,44px);line-height:1.3}
+.section-heading>p,.approach-title>p,.about-top>p{font-size:14px;line-height:1.9}
+.filter-chip{font-size:12px}
+.project-body h3{font-size:24px}
+.project-feature .project-body h3{font-size:27px}
+.project-feature .project-body h3 span{font-size:14px}
+.project-body>p,.project-feature .project-body>p{font-size:14px;line-height:1.8}
+.project-meta,.status-pill{font-size:10px}
+.project-result strong{font-size:19px}
+.project-result span{font-size:12px}
+.tag-list span{font-size:10px}
+.approach-title h2{font-size:clamp(30px,2.5vw,34px);line-height:1.42}
+.approach-step h3{font-size:16px}
+.approach-step p{font-size:13px;line-height:1.8}
+.resume-group>h3{font-size:16px}
+.resume-entry h4{font-size:15px}
+.resume-entry h4 span{font-size:13px}
+.resume-entry p{font-size:13px;line-height:1.85}
+.skill-label{font-size:11px}
+.skill-list span{font-size:12px}
+.award-line{font-size:13px}
+.award-line>b{font-size:12px}
+.award-line small{font-size:11px}
+.contact-inner h2{font-size:clamp(30px,2.5vw,34px)}
+@media(max-width:900px){.hero{min-height:560px;padding-top:24px}.hero-art{height:330px}}
+@media(max-width:650px){
+  .hero{padding-top:20px;padding-bottom:48px;min-height:0}
+  .hero h1{font-size:clamp(27px,7.2vw,31px);line-height:1.35;margin:17px 0 15px}
+  .hero-lede{font-size:14px}
+  .hero-actions{margin-top:20px}
+  .hero-footnote{margin-top:25px}
+  .hero-art{height:255px;margin:12px auto 0}
+  .section-heading h2,.approach-title h2,.contact-inner h2{font-size:30px}
+  .about-top h2{font-size:30px}
+  .section-heading>p,.approach-title>p,.about-top>p{font-size:13px}
+  .project-body h3,.project-feature .project-body h3{font-size:23px}
+  .project-body>p,.project-feature .project-body>p{font-size:13px}
+  .approach-step h3{font-size:15px}
+  .approach-step p,.resume-entry p{font-size:12px}
+  .resume-entry h4{font-size:14px}
+  .skill-list span{font-size:11px}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
