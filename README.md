@@ -14,11 +14,11 @@ python -m http.server 8000 --directory .
 
 각 프로젝트 카드에서 GitHub 저장소로 이동할 수 있습니다.
 - Polight: https://github.com/GeeYun086/capstone-polight-ai
-- TeamLog: https://github.com/GeeYun086/teamwork-log
+- Teamwork Log: https://github.com/GeeYun086/teamwork-log
 - Korea Public Data MCP: https://github.com/GeeYun086/korea-public-data-mcp
 - Tech Monitoring MCP: https://github.com/GeeYun086/tech-monitoring-mcp
 
-TeamLog의 실사용과 단독 개발은 사용자 제공 정보에 기반합니다. 사용 인원이나 시간 절감 수치는 확인 전까지 기재하지 않았습니다.
+Teamwork Log의 실사용과 직접 개발은 사용자 제공 정보에 기반합니다. 사용 인원이나 시간 절감 수치는 확인 전까지 기재하지 않았습니다.
 
 ## 배포된 사이트
 
