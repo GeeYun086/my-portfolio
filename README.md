@@ -22,5 +22,5 @@ TeamLog의 실사용과 단독 개발은 사용자 제공 정보에 기반합니
 
 ## 배포된 사이트
 
-https://geeyun086.github.io/daangn-portfolio/
+https://geeyun086.github.io/my-portfolio/
 
